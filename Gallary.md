@@ -1,6 +1,4 @@
-Welcome to the ggbump wiki!
-
-# Implementations
+# Implementations of ggbump
 
 ## My year on Spotify
 
