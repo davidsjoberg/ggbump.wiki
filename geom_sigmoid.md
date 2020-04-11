@@ -49,4 +49,4 @@ You will need to specify the aestethics `x`, `y`, `xend`, `yend` and
 
     p1 / p2
 
-![](pancakes_files/figure-markdown_strict/cars-1.png)
+![](https://user-images.githubusercontent.com/44140737/79050627-9268c880-7c2b-11ea-9afb-263cce8f98f3.png)
