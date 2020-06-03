@@ -437,7 +437,7 @@ was not among the top 5 tags.
 
     p <- rk %>% 
       ggplot(aes(order, rank, color = tags, group = tags)) +
-      geom_bump(aes(smooth = 15), size = 2, alpha = 0.2) +
+      geom_bump(smooth = 15, size = 2, alpha = 0.2) +
       scale_y_reverse() 
 
     p
@@ -448,8 +448,8 @@ The next layer adds the lines during the seasons the tags where top 5.
 
     p <- p +
       geom_bump(data = rk %>% filter(rank <= 5), 
-                aes(order, rank, group = group, smooth = 15, color = tags), 
-                size = 2, inherit.aes = F)
+                aes(order, rank, group = group, color = tags), 
+                smooth = 15, size = 2, inherit.aes = F)
 
     p
 
